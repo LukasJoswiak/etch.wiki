@@ -1,6 +1,6 @@
 Syntax highlighting is performed with [Chroma](https://github.com/alecthomas/chroma) and must be explicitly enabled with a few flags in your site configuration.
 
-```
+``` toml
 pygmentsUseClasses = true  # use class names instead of directly inserting color codes
 pygmentsCodeFences = true  # enable GitHub style code snippets
 
@@ -28,7 +28,7 @@ You can also enable GitHub style code snippets with the `pygmentsCodeFences` fla
 
 The default syntax theme is Monokai. To use a different theme, [generate a new stylesheet](https://gohugo.io/content-management/syntax-highlighting/). Run the following commands from the root of your website.
 
-```bash
+``` bash
 $ mkdir -p assets/css/
 $ hugo gen chromastyles --style=monokailight > assets/css/syntax.css
 ```
