@@ -10,7 +10,7 @@ The following is a list of parameters used by Etch.
 
 ## Permalink Configuration
 
-Etch recommends removing the subdirectory for posts, turning *example.com/posts/some-post.md* into *example.com/some-post.md*. This is done by editing the path for a section. See https://gohugo.io/content-management/urls/ for more info.
+Etch recommends removing the subdirectory for posts in URLs, turning *example.com/posts/some-post.md* into *example.com/some-post.md*. This is done by editing the path for a section. See https://gohugo.io/content-management/urls/ for more info.
 
 | Name          | Type          | Description   | Example       |
 | ------------- |---------------| --------------|---------------|
