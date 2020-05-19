@@ -1,31 +1,7 @@
-# Installation
+Welcome to the Wiki!
 
-To install `etch`, clone the repository into the `themes` folder in the root of your site.
+## Basic Usage
 
-```
-$ git clone git@github.com:LukasJoswiak/etch.git themes/etch
-```
-
-Then, use the theme to generate your site.
-
-```
-$ hugo server -t etch
-```
-
-# Writing
-
-Writing should go in `content/posts`. This is important, as the theme looks in this folder for posts to display on the homepage. Create a new post with the command:
-
-```bash
-hugo new posts/my-post.md
-```
-
-# Supporting Pages
-
-Single use pages should be added to folders inside of content. For example, to create an *About* page, run:
-
-```bash
-hugo new about/index.md
-```
-
-Content not in `content/posts` will show in the navigation bar up top.
+* [Getting started](https://github.com/LukasJoswiak/etch/wiki/Getting-started)
+* [Configuration](https://github.com/LukasJoswiak/etch/wiki/Configuration)
+* [Syntax highlighting](https://github.com/LukasJoswiak/etch/wiki/Syntax-highlighting)
