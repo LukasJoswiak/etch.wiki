@@ -6,6 +6,7 @@ The following is a list of parameters used by Etch.
 | ------------- |---------------| --------------|---------------|
 | description   | string        | Description of the site. | `"This is a description"` |
 | copyright     | string        | Copyright placed at bottom of each page. | `"Copyright © 2020 Your Name"` |
+| dark          | string        | Dark mode setting. Choose from `auto` (default), `on`, or `off` ([more info](https://github.com/LukasJoswiak/etch/wiki/Dark-mode)). | `"auto"` |
 | highlight     | boolean       | Enables import of CSS highlight stylesheet if true ([more info](https://github.com/LukasJoswiak/etch/wiki/Syntax-highlighting)). | `true` |
 
 ## Permalink Configuration
