@@ -33,6 +33,7 @@ pygmentsUseClasses = true
 [params]
   description = "Your site description"
   copyright = "Copyright © 2020 Your Name"
+  dark = "auto"
   highlight = true
 
 [permalinks]
