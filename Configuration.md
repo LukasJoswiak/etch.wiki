@@ -9,6 +9,10 @@ The following is a list of parameters used by Etch.
 | dark          | string        | Dark mode setting. Choose from `auto` (default), `on`, or `off` ([more info](https://github.com/LukasJoswiak/etch/wiki/Dark-mode)). | `"auto"` |
 | highlight     | boolean       | Enables import of CSS highlight stylesheet if true ([more info](https://github.com/LukasJoswiak/etch/wiki/Syntax-highlighting)). | `true` |
 
+## Menu Configuration
+
+See [Navigation](https://github.com/LukasJoswiak/etch/wiki/Navigation).
+
 ## Permalink Configuration
 
 Etch recommends removing the subdirectory for posts in URLs, turning *example.com/posts/some-post.md* into *example.com/some-post.md*. This is done by editing the path for the posts section. See https://gohugo.io/content-management/urls/ for more info.
