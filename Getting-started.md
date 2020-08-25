@@ -16,6 +16,8 @@ $ hugo server -t etch
 
 Use the [sample configuration](https://github.com/LukasJoswiak/etch/wiki/Configuration#sample-configuration) as a starting point. See the [configuration](https://github.com/LukasJoswiak/etch/wiki/Configuration) page for more info.
 
+***Note**: if you are using Netlify to host your site, you must [add Etch as a submodule](https://gohugo.io/hosting-and-deployment/hosting-on-netlify/#use-hugo-themes-with-netlify) instead of cloning.*
+
 # Writing
 
 Writing should go in `content/posts`. This is important, as the theme looks in this folder for posts to display on the homepage. Create a new post with the command:
