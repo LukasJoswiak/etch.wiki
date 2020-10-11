@@ -2,10 +2,10 @@ Etch is a minimal theme with a focus on content. Follow the steps below to get s
 
 # Installation
 
-To install `etch`, clone the repository into the `themes` folder in the root of your site.
+To install `etch`, download the repository into the `themes` folder in the root of your site.
 
 ```
-$ git clone git@github.com:LukasJoswiak/etch.git themes/etch
+$ git submodule add https://github.com/LukasJoswiak/etch.git themes/etch
 ```
 
 Then, use the theme to generate your site.
@@ -15,8 +15,6 @@ $ hugo server -t etch
 ```
 
 Use the [sample configuration](https://github.com/LukasJoswiak/etch/wiki/Configuration#sample-configuration) as a starting point. See the [configuration](https://github.com/LukasJoswiak/etch/wiki/Configuration) page for more info.
-
-***Note**: if you are using Netlify to host your site, you must [add Etch as a submodule](https://gohugo.io/hosting-and-deployment/hosting-on-netlify/#use-hugo-themes-with-netlify) instead of cloning.*
 
 # Writing
 
